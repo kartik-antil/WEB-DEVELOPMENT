@@ -1,0 +1,117 @@
+.logo img{
+            width: 164px;
+        }
+        nav{
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            font-family: " segoe UI";
+        }
+        .right ul{
+            display: flex;
+            gap:34px ;
+        }
+        .right ul li{
+            list-style: none;
+            align-items: center;
+            cursor: pointer;
+            display: flex;
+            
+        }
+        .right ul li img{
+            height: 12px;
+            padding:9px 9px;
+        }
+        .first{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 25px;
+            margin: 70px;
+            font-family: sans-serif;
+
+
+        }
+        .first span{
+            font-size: 40px;
+        }
+        
+        .first span img{
+            margin: 0 23px;
+        }
+        .first p{
+            font-size:21px;
+            text-align:center;
+            width:70vw;
+        }
+        .btn{
+                    border-radius: 4px;
+                    font-weight: 550;
+                    background-color: #43b5e3;
+                    padding: 14px 16px;
+                    color: white;
+                    border: none;
+                    margin: 12px;
+                    cursor: pointer;
+
+        }
+        .btn a{
+            text-decoration: none;
+            color: white;
+        }
+        .green{
+            background-color: rgb(92, 217, 92);
+        }
+        .flex{
+            display: flex;
+        }
+        .download .small{
+            font-size: 12px;
+
+        }
+        .second{
+            display: flex;     
+            justify-content: center;
+           
+        }
+        .items{
+            padding: 23px;
+            border-radius: 12px;
+            background-color: rgba(211, 233, 242, 0.674);
+            font-size: 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+        }
+        .item-lang{
+            font-weight: 550;
+            text-align: center;
+            padding-bottom: 36px;
+        }
+        .grid{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr ;
+            gap:12px;
+            
+        }
+        .download span{
+            font-size: 34px;
+        }
+        .download img{
+            height: 38px;
+            width: 39px;
+            padding:0 12px;
+        }
+        .download{
+            gap: 20px;
+            font-family: sans-serif;
+            
+        }
+        @media screen and (max-width:1145px){
+            .grid{
+                
+                grid-template-columns: 1fr ;
+                
+            }
+            
+        }
